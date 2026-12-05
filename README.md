@@ -1,4 +1,4 @@
-# Hotel Booking & Revenue Analysis
+# Hotel Booking & Revenue Performance Analysis
 
 An analysis of hotel booking data to evaluate key business areas, including booking trends, customer behaviour, cancellations, revenue, customer loyalty, and booking channel performance. Microsoft Excel was used for data cleaning, SQL for data analysis, and Power BI for interactive dashboards and visualisation. The project aims to generate actionable insights and recommendations to optimise bookings, improve customer experience, and support planning for the upcoming year.
 
