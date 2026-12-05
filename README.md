@@ -73,5 +73,5 @@ Based on the analysis, the following recommendations can help the hotel prepare 
 
 # Links
 
-- [LinkedIn Profile](www.linkedin.com/in/agnik-dey-77884b445)
+- [LinkedIn Profile]([www.linkedin.com/in/agnik-dey-77884b445](https://www.linkedin.com/in/agnik-dey-77884b445/))
 
