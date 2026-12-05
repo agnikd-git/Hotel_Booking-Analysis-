@@ -26,7 +26,7 @@ Ultimately, the goal is to leverage insights from the previous year's data to op
 **1. Data Cleaning** — Python Pandas
 Prepared the raw dataset for analysis by carrying out data-cleaning and preparation tasks.
 - Reviewed the dataset for data-quality issues.
-- Resolved missing records by analyzing business-appropriate defaults.
+- Investigated missing values and handled them based on their business context.
 - Standardized text data, Renamed columns.
 - Identified and resolved Duplication issues.
 - Organised the data for the analysis workflow.
