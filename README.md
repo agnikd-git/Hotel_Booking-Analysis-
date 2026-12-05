@@ -2,6 +2,9 @@
 
 An analysis of hotel booking data to evaluate key business areas, including booking trends, customer behaviour, cancellations, revenue, customer loyalty, and booking channel performance. Python pandas was used for data cleaning, SQL for data analysis, and Power BI for interactive dashboards and visualisation. The project aims to generate actionable insights and recommendations to optimise bookings, improve customer experience, and support planning for the upcoming year.
 
+
+(assets/h_booking dashboard_png.png)
+
 # Tools & Technologies
 
 - Python Pandas - Data cleaning and preparation
