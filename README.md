@@ -1,10 +1,10 @@
 # Hotel Booking & Revenue Performance Analysis
 
-An analysis of hotel booking data to evaluate key business areas, including booking trends, customer behaviour, cancellations, revenue, customer loyalty, and booking channel performance. Microsoft Excel was used for data cleaning, SQL for data analysis, and Power BI for interactive dashboards and visualisation. The project aims to generate actionable insights and recommendations to optimise bookings, improve customer experience, and support planning for the upcoming year.
+An analysis of hotel booking data to evaluate key business areas, including booking trends, customer behaviour, cancellations, revenue, customer loyalty, and booking channel performance. Python pandas was used for data cleaning, SQL for data analysis, and Power BI for interactive dashboards and visualisation. The project aims to generate actionable insights and recommendations to optimise bookings, improve customer experience, and support planning for the upcoming year.
 
 # Tools & Technologies
 
-- Microsoft Excel -	Data cleaning and preparation
+- Python Pandas - Data cleaning and preparation
 - SQL -	Data querying, aggregation, and analysis
 - Microsoft Power BI -	Data modelling, DAX, data visualisation, and dashboard development
 
@@ -20,10 +20,12 @@ Ultimately, the goal is to leverage insights from the previous year's data to op
 
 # Project Workflow
 
-**1. Data Cleaning** — Microsoft Excel
+**1. Data Cleaning** — Python Pandas
 Prepared the raw dataset for analysis by carrying out data-cleaning and preparation tasks.
 - Reviewed the dataset for data-quality issues.
-- Cleaned and prepared the data for querying.
+- Resolved missing records by analyzing business-appropriate defaults.
+- Standardized text data, Renamed columns.
+- Identified and resolved Duplication issues.
 - Organised the data for the analysis workflow.
 
 **2. Data Analysis** — SQL
@@ -32,9 +34,9 @@ Prepared the raw dataset for analysis by carrying out data-cleaning and preparat
 The SQL scripts used for the analysis are available in the [`sql/`](sql/) folder.
 
 **3. Data Visualisation** — Power BI
-Developed Power BI dashboards to present the results in a clear, business-focused format.
+Created DAX measures and developed Power BI dashboards to present the results in a clear, business-focused format.
 
-The report is organised into three analytical sections:
+The report is organised into Two analytical sections:
 
 
 
@@ -42,15 +44,13 @@ The report is organised into three analytical sections:
 # Key Findings
 
 The following findings are based on the metrics and visuals in the Power BI dashboards.
-1. Booking volume: The dataset contains approximately 5,000 bookings, including cancellations, with approximately 3,560 confirmed bookings.
-2. Cancellations: The reported cancellation rate is 28.72%, indicating that cancellations represent a substantial share of booking activity.
-3. Revenue: The dashboards report total revenue of approximately $898.64K.
-4. Revenue by loyalty level: Non-members contribute the largest revenue amount (approximately $346.46K), followed by Essential members (approximately $216.75K).
-5. Bookings by channel: At-the-hotel bookings represent the largest share (29.46%), followed by Velora.com (23.06%) and GDS (20.85%).
-6. Cancellation lead time: The “More Than a Month Ahead” category has the highest displayed cancellation count (694) among the lead-time categories.
-7. Day of the week: Thursday has the highest booking count (579) in the day-of-week comparison.
-8. Booking and stay trends: The timeline charts show a noticeable increase in activity around September and October 2024.
-9. Room rate and cancellations: The scatter plot shows a positive association between room rate and the displayed cancellation measure. This is a pattern in the data and does not establish that higher room rates cause cancellations.
+1. Booking volume: The dataset contains approximately 5,000 bookings, including cancellations, with approximately 3,620 confirmed bookings.
+2. Cancellations: The reported cancellation rate is 28.50%, indicating that cancellations represent a substantial share of booking activity.
+3. Revenue: A total revenue of approximately $961.61K.
+4. Revenue by loyalty level: Non-members contribute the largest revenue amount (approximately $348.21K), followed by Essential members (approximately $220.52K).
+5. Bookings by channel: At-the-hotel bookings represent the largest share (29.23%), followed by Velora.com (22.76%) and GDS (20.50%).
+6. Booking and Cancellation lead time: Customers tend to book 'One week ahead' the most with 2148 bookings and cancellation for “More Than a Month Ahead” category has the highest displayed cancellation count (667) among the lead-time categories.
+7. Booking and stay trends: The data shows a noticeable increase in activity around September and October 2024.
 
 
 
