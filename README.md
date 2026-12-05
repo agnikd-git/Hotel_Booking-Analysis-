@@ -68,10 +68,3 @@ Based on the analysis, the following recommendations can help the hotel prepare 
 5. Plan Staffing and Operations: Use historical booking patterns and average length of stay to forecast customer demand, plan staffing requirements, and ensure the hotel is prepared to accommodate guests during busy periods.
 
 6. Review Pricing Strategies: Analyse room rates, booking trends, and cancellation patterns to identify opportunities for better pricing strategies that maximise revenue while remaining competitive.
-
-
-
-# Links
-
-- [LinkedIn Profile]([www.linkedin.com/in/agnik-dey-77884b445](https://www.linkedin.com/in/agnik-dey-77884b445/))
-
