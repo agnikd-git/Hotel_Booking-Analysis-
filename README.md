@@ -39,10 +39,7 @@ The SQL scripts used for the analysis are available in the repository.
 **3. Data Visualisation** — Power BI
 Created DAX measures and developed Power BI dashboards to present the results in a clear, business-focused format.
 
-The report is organised into Two analytical sections:
-
-
-
+The report is organised into Three analytical sections: Summary, Booking Performance Analysis and Revenue and Customer Analysis
 
 # Key Findings
 
