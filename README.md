@@ -34,7 +34,7 @@ Prepared the raw dataset for analysis by carrying out data-cleaning and preparat
 **2. Data Analysis** — SQL
 
   
-The SQL scripts used for the analysis are available in the [`sql/`](sql/) folder.
+The SQL scripts used for the analysis are available in the repository.
 
 **3. Data Visualisation** — Power BI
 Created DAX measures and developed Power BI dashboards to present the results in a clear, business-focused format.
